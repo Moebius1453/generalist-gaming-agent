@@ -1,0 +1,28 @@
+{
+ "id": "moebius1453/gga-handoff-v1",
+ "title": "GGA Handoff V1",
+ "code_file": "handoff.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "keywords": [
+  "gpu"
+ ],
+ "dataset_sources": [
+  "dfranzen/pennyroyal-v253",
+  "carsonrodrigues/py312-portable"
+ ],
+ "competition_sources": [
+  "generalist-gaming-agent"
+ ],
+ "kernel_sources": [],
+ "model_sources": [
+  "dfranzen/albucino-qwen3-8-flash-next-drafter/Transformers/default/1",
+  "dfranzen/albucino-qwen3.8-flash-next-w4a16-fp8ple/Transformers/default/1"
+ ],
+ "machine_shape": "NvidiaRtxPro6000",
+ "docker_image": "gcr.io/kaggle-private-byod/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf"
+}
